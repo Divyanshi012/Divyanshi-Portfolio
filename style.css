@@ -1024,3 +1024,85 @@ nav.scrolled{
   }
   html{ scroll-behavior:auto; }
 }
+
+/* About stats: 2 x 2 grid */
+.stats{
+  grid-template-columns:1fr 1fr;
+}
+
+/* Soft skills */
+.sub-title{
+  font-family:'Playfair Display',serif;
+  font-size:26px;
+  color:var(--cream);
+  margin:56px 0 22px;
+}
+
+.soft-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+.soft-card{
+  padding:22px 24px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--r);
+}
+
+.soft-card h4{
+  font-size:15px;
+  font-weight:600;
+  color:var(--gold-light);
+  margin-bottom:6px;
+}
+
+.soft-card p{
+  font-size:14px;
+  color:var(--muted);
+}
+
+/* Bullet lists in timeline and project cards */
+.tl-list,
+.card-list{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.tl-list li,
+.card-list li{
+  position:relative;
+  padding-left:18px;
+  color:var(--muted);
+}
+
+.tl-list li::before,
+.card-list li::before{
+  content:'';
+  position:absolute;
+  left:0;
+  top:0.7em;
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:var(--gold);
+}
+
+.tl-list{ max-width:62ch; }
+
+.card-sub{
+  margin-top:-8px;
+  font-size:14px;
+  font-style:italic;
+  color:var(--green-bright) !important;
+}
+
+.card .chips{ margin-top:auto; }
+
+@media (max-width:520px){
+  .stats{ grid-template-columns:1fr 1fr; gap:12px; }
+  .stat{ padding:18px; }
+  .stat-num{ font-size:34px; }
+}
